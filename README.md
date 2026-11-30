@@ -28,7 +28,7 @@ Other:
 The maker's [official changelog](https://jp.candyhouse.co/pages/changelog) credits me by name for the fixes to #102, #103 and #104.
 
 **Past work**
-External QA for a Hall-effect keyboard maker, April 2023 to February 2024: reproduced user-reported issues from Japan and passed them to the R&D team.
+External QA for DrunkDeer (Hall-effect keyboards), April 2023 to February 2024: reproduced user-reported issues from Japan and passed them to the R&D team.
 
 I don't have QA certifications. I write English with translation tools and AI.
 
