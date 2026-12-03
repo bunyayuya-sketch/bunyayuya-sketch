@@ -7,12 +7,12 @@ I don't publish reviews or post on social media. My reports stay with the maker,
 - Daily use on my own Windows 11 desktop and Android phones, then one report: steps to reproduce, expected and actual behavior, how often it happens, screenshots or logs
 - Firmware and web-driver updates: I can re-test the same points to see whether a fix holds
 - Japanese wording in drivers, apps and manuals (native speaker)
-- Security issues are never posted publicly: I report them privately to the maker first, and to IPA (Japan) when needed
+- Security issues are never posted publicly: I report them privately to the maker first, and to IPA (Japan) when needed. Under an NDA, I follow its terms.
 
 **Devices I test on**
 Windows 11 desktop (Ryzen 7 5800X3D, RTX 3080), a 400 Hz monitor, 60% Hall-effect and 65% keyboards, gaming mice, Galaxy Z Fold7, OPPO Find X8 Ultra
 
-**Reports on a maker's public issue tracker (open-source Android app)**
+**Reports on a maker's public issue tracker (open-source Android app, Nov 2026)**
 Fixed:
 - [#102 A second, button-less ongoing notification (fixed by the maintainers in app 3.0.266; I re-tested and closed it)](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/102)
 - [#104 App returns to Home when rotating or folding (fixed by the maintainers in app 3.0.266; I re-tested and closed it)](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/104)
