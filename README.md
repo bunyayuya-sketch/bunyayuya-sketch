@@ -18,6 +18,7 @@ The maintainers fixed all three in app 3.0.266, and I re-tested each fix on the 
 - The same maker's web app, [#16](https://github.com/CANDY-HOUSE/biz.candyhouse.co/pull/16): four Japanese UI strings (a typo, a particle and two wording fixes)
 
 **How I work**
+- Available for paid QA and Japanese localization work (NDA OK)
 - Daily use on my own Windows 11 desktop and Android phones, then one report: steps to reproduce, expected and actual behavior, how often it happens, screenshots or logs
 - Firmware and web-driver updates: I can re-test the same points to see whether a fix holds
 - Japanese wording in apps, drivers and manuals
@@ -27,7 +28,5 @@ The maintainers fixed all three in app 3.0.266, and I re-tested each fix on the 
 **Past work**
 
 External QA for DrunkDeer (Hall-effect keyboards), April 2023 to February 2024: reproduced and organized issues reported by users in Japan, passed them to the R&D team, and checked products before release.
-
-I don't have QA certifications. I write English with translation tools and AI.
 
 Contact: bunyayuya@gmail.com
