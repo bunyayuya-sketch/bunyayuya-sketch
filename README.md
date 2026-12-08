@@ -7,15 +7,29 @@ I test Android apps, web libraries and PC peripherals on real devices, and turn 
 - [#103](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/103) Auto-unlock armed only once after leaving
 - [#104](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/104) Rotating or folding the phone sent the app back to Home
 
-The maintainers fixed all three in app 3.0.266, and I re-tested each fix on the release. The maker's [official changelog](https://jp.candyhouse.co/pages/changelog) credits me by name for all three.
+The maintainers fixed #102–#104 in app 3.0.266, and I re-tested each fix on the release. The maker's [official changelog](https://jp.candyhouse.co/pages/changelog) credits me by name for all three.
 
 **Confirmed by the maintainers**
 - [#107](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/107) Guest key: the app stayed at "Waiting gatt" after the internet returned. Reproduced on Android and iOS; the fix is listed in the maker's Dec 4 changelog.
+- [#110](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/110) Changing dark mode or font size sent the open screen back to Home. Fixed in code; I will re-test it on the next release.
 
-**Open pull requests** (Dec 2026)
-- three.js [#35796](https://github.com/mrdoob/three.js/pull/35796): `HTMLMesh` left out every line of wrapped text after the first, which happens more often with Chinese, Japanese and Korean text. The PR draws each line where the browser laid it out. [vincentfretin](https://github.com/vincentfretin) added line caching and justify/RTL support and measured it on a Quest 3; his [aframe-htmlmesh#36](https://github.com/AdaRoseCannon/aframe-htmlmesh/pull/36) (open) uses the same code and cites this PR. [Example pages and benchmark](https://github.com/bunyayuya-sketch/htmlmesh-tests)
-- three.js [#35842](https://github.com/mrdoob/three.js/pull/35842): `HTMLMesh` kept its first texture and plane size after the element was resized. Found while testing the PR above.
-- The same maker's web app, [#16](https://github.com/CANDY-HOUSE/biz.candyhouse.co/pull/16): four Japanese UI strings (a typo, a particle and two wording fixes)
+**Merged pull requests**
+- three.js [#35842](https://github.com/mrdoob/three.js/pull/35842) (merged Dec 7): `HTMLMesh` kept its first texture and plane size after the element was resized.
+
+**Closed pull request, approach used elsewhere**
+- three.js [#35796](https://github.com/mrdoob/three.js/pull/35796): drew each wrapped line in `HTMLMesh` where the browser laid it out (wrapped text after the first line was missing, which happens more often with Chinese, Japanese and Korean text). Closed; [vincentfretin](https://github.com/vincentfretin)'s three.js [#35870](https://github.com/mrdoob/three.js/pull/35870) and [aframe-htmlmesh#36](https://github.com/AdaRoseCannon/aframe-htmlmesh/pull/36), both merged on Dec 7, reference it. [Example pages and benchmark](https://github.com/bunyayuya-sketch/htmlmesh-tests)
+
+**Recent public reports** (Dec 2026): issues in [gemini-cli](https://github.com/google-gemini/gemini-cli/issues?q=author%3Abunyayuya-sketch), [python-genai](https://github.com/googleapis/python-genai/issues/3491), [js-genai](https://github.com/googleapis/js-genai/issues/2264) and [pulsar2-docs](https://github.com/AXERA-TECH/pulsar2-docs/issues/22), and Japanese translation fixes for [QIDIStudio](https://github.com/QIDITECH/QIDIStudio/pull/275).
+
+**Test setup**
+- Windows 11 desktop (Ryzen 7 5800X3D, RTX 3080 12GB, 64GB RAM)
+- Android: Galaxy Z Fold7 and OPPO Find X8 Ultra (China version), with adb for repeatable runs and logs
+- Keyboards and mice in daily use (Hall-effect keyboard, wireless mice), smart-home devices (smart lock and hub, SwitchBot)
+- No iOS or macOS devices
+
+**Working terms**
+- Communication in English by email or WeChat (text only)
+- The rate depends on the scope and is shared on request
 
 **How I work**
 - Available for paid QA and Japanese localization work (NDA OK)
