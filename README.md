@@ -10,7 +10,7 @@ I test Android apps, web libraries and PC peripherals on real devices, and turn 
 The maintainers fixed #102–#104 in app 3.0.266, and I re-tested each fix on the release. The maker's [official changelog](https://jp.candyhouse.co/pages/changelog) credits me by name for all three.
 
 **Confirmed by the maintainers**
-- [#107](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/107) Guest key: the app stayed at "Waiting gatt" after the internet returned. Reproduced on Android and iOS; the fix is listed in the maker's Dec 4 changelog.
+- [#107](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/107) Guest key: the app stayed at "Waiting gatt" after the internet returned. Reproduced by the maintainers on Android and iOS; the fix is listed in the maker's Dec 4 changelog.
 - [#110](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/110) Changing dark mode or font size sent the open screen back to Home. Fixed in code; I will re-test it on the next release.
 
 **Merged pull requests**
