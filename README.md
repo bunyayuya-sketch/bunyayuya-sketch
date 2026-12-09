@@ -11,7 +11,7 @@ The maintainers fixed #102–#104 in app 3.0.266, and I re-tested each fix on th
 
 **Confirmed by the maintainers**
 - [#107](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/107) Guest key: the app stayed at "Waiting gatt" after the internet returned. Reproduced by the maintainers on Android and iOS; the fix is listed in the maker's Dec 4 changelog.
-- [#110](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/110) Changing dark mode or font size sent the open screen back to Home. Fixed in code; I will re-test it on the next release.
+- [#110](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/110) Changing dark mode or font size sent the open screen back to Home. Fixed by the maintainers; I re-tested it on 3.0.266 (956) and the screen stays open.
 - python-genai [#3491](https://github.com/googleapis/python-genai/issues/3491) `McpToGenAiToolAdapter` ignored `is_agent_platform`, so Agent Platform MCP sessions were converted to `Schema`. The maintainer confirmed it from the code (`type: bug`, `priority: p2`).
 
 **Merged pull requests**
