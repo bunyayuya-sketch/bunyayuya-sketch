@@ -87,7 +87,7 @@ The maintainers fixed #102–#104 in app 3.0.266, and I re-tested each fix on th
 
 
 
-External QA for DrunkDeer (Hall-effect keyboards), April 2023 to February 2024: reproduced and organized issues reported by users in Japan, passed them to the R&D team, and checked products before release.
+Paid external QA for DrunkDeer (Hall-effect keyboards), April 2023 to February 2024: reproduced and organized issues reported by users in Japan, passed them to the R&D team, and checked products before release.
 
 
 
