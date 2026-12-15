@@ -1,10 +1,12 @@
-### Yuya Bunya · Product QA tester based in Osaka, Japan
+### Yuya Bunya · Technical QA & Bug Reproduction (Osaka, Japan)
 
+I test Android apps, SDKs, web libraries, and PC peripherals on real devices and at the source-code level, turning issues into minimal, reproducible reports that engineering teams can act on directly. Native Japanese speaker. Available for freelance / contract QA.
 
-
-I test Android apps, web libraries and PC peripherals on real devices, and turn what I find into reports that developers can reproduce. Native Japanese speaker.
-
-
+**Highlights**
+- **three.js**: Merged PR ([#35842](https://github.com/mrdoob/three.js/pull/35842)); text-wrapping fix approach in [#35796](https://github.com/mrdoob/three.js/pull/35796) referenced in `three.js` [#35870](https://github.com/mrdoob/three.js/pull/35870) and `aframe-htmlmesh` [#36](https://github.com/AdaRoseCannon/aframe-htmlmesh/pull/36)
+- **Google GenAI SDKs**: Maintainer-confirmed bugs (`type: bug`, `priority: p2`) in `python-genai` ([#3491](https://github.com/googleapis/python-genai/issues/3491)) and `js-genai` ([#2264](https://github.com/googleapis/js-genai/issues/2264))
+- **CANDY HOUSE (Android)**: Credited by name in the [official changelog](https://jp.candyhouse.co/pages/changelog) for [#102](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/102)–[#104](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/104) (re-tested on v3.0.266); [#107](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/107) and [#110](https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/issues/110) also reproduced and fixed by maintainers
+- **Paid External QA (DrunkDeer, Apr 2023 – Feb 2024)**: Pre-release testing and Japanese-user bug reproduction / triage directly for R&D
 
 **Fixed after my reports** (a maker's open-source Android app, Nov 2026)
 
