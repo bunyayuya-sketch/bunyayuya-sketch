@@ -10,7 +10,7 @@ I test hardware and apps on real devices, reproduce each issue, and send the eng
 - **Google GenAI SDKs**: two bugs labeled `type: bug` / `priority: p2` by the maintainers ([python-genai #3491](https://github.com/googleapis/python-genai/issues/3491), [js-genai #2264](https://github.com/googleapis/js-genai/issues/2264)).
 - **MCP python-sdk**: [#4118](https://github.com/modelcontextprotocol/python-sdk/issues/4118), confirmed on `main` by another contributor.
 
-**Open reports:** [esptool #1210](https://github.com/espressif/esptool/issues/1210), [MaixCDK #146](https://github.com/sipeed/MaixCDK/issues/146), [lmstudio-js #725](https://github.com/lmstudio-ai/lmstudio-js/issues/725), [gemini-cli](https://github.com/google-gemini/gemini-cli/issues?q=author%3Abunyayuya-sketch), [pulsar2-docs #22](https://github.com/AXERA-TECH/pulsar2-docs/issues/22), and an open Japanese translation PR for [QIDIStudio](https://github.com/QIDITECH/QIDIStudio/pull/275).
+**Open reports:** [esptool #1210](https://github.com/espressif/esptool/issues/1210), [MaixCDK #146](https://github.com/sipeed/MaixCDK/issues/146), [lmstudio-js #725](https://github.com/lmstudio-ai/lmstudio-js/issues/725), [gemini-cli](https://github.com/google-gemini/gemini-cli/issues?q=author%3Abunyayuya-sketch), [pulsar2-docs #22](https://github.com/AXERA-TECH/pulsar2-docs/issues/22), [ax-llm #87](https://github.com/AXERA-TECH/ax-llm/issues/87), and an open Japanese translation PR for [QIDIStudio](https://github.com/QIDITECH/QIDIStudio/pull/275).
 
 ---
 
